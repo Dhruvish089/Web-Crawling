@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Data files / folders
+data/
+
+.vscode/
+
+.pytest_cache/
+
+.mypy_cache/
+
+.ruff_cache/
+
+.coverage/htmlcov
+
+# Python cache
+__pycache__/
+*.pyc
